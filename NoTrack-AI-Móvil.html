@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Esta línea es CRUCIAL para que se vea bien en Android -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NoTrack AI - Móvil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header compacto para móvil -->
+        <header class="header">
+            <div class="logo">NoTrack</div>
+            <div class="user-menu">⚙️</div>
+        </header>
+
+        <!-- Área de generación -->
+        <main class="main-content">
+            <div class="input-area">
+                <textarea id="prompt" placeholder="Describe tu imagen aquí..." rows="2"></textarea>
+                <div class="controls">
+                    <button id="generate-btn">Generar</button>
+                </div>
+            </div>
+
+            <!-- Resultado -->
+            <div id="result-container" class="hidden">
+                <img id="generated-image" src="" alt="Imagen generada">
+                <p id="status">Generando...</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
